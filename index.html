@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toji Mahal Kafe - Menu</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D97706',
+                        secondary: '#DC2626'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <header class="fixed top-0 w-full bg-white shadow-lg z-50">
+        <div class="px-4 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                   <img class="w-10 h-10 rounded-full" src="logo.jpg" alt="">
+                    </div>
+                    <div>
+                        <h1 class="font-['Pacifico'] text-xl text-primary">Toji Mahal</h1>
+                     
+                    </div>
+                </div>
+                <a href="savat.html">
+                <div class="relative">
+                    <div class="w-10 h-10 flex items-center justify-center cursor-pointer">
+                        <i class="ri-shopping-cart-line text-2xl text-gray-700"></i>
+                        <span class="absolute -top-1 -right-1 bg-secondary text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">3</span>
+                    </div>
+                </div>
+            </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-20 pb-20">
+        <section class="px-4 py-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Kategoriyalar</h2>
+            <div class="grid grid-cols-3 gap-4 mb-8">
+                <div class="category-item bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow" data-category="main">
+                    <div class="w-12 h-12 mx-auto mb-2 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Traditional%20Indian%20curry%20dish%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=100&height=100&seq=1&orientation=squarish" alt="Bosh taomlar" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-xs text-center text-gray-700 font-medium" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Bosh taomlar</p>
+                </div>
+                <div class="category-item bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow" data-category="soup">
+                    <div class="w-12 h-12 mx-auto mb-2 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Traditional%20soup%20bowl%20with%20steam%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=100&height=100&seq=2&orientation=squarish" alt="Sho'rvalar" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-xs text-center text-gray-700 font-medium" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Sho'rvalar</p>
+                </div>
+                <div class="category-item bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow" data-category="salad">
+                    <div class="w-12 h-12 mx-auto mb-2 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Fresh%20vegetable%20salad%20bowl%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=100&height=100&seq=3&orientation=squarish" alt="Salatlar" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-xs text-center text-gray-700 font-medium" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Salatlar</p>
+                </div>
+                <div class="category-item bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow" data-category="drinks">
+                    <div class="w-12 h-12 mx-auto mb-2 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Traditional%20Indian%20drink%20glass%20with%20colorful%20liquid%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=100&height=100&seq=4&orientation=squarish" alt="Ichimliklar" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-xs text-center text-gray-700 font-medium" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Ichimliklar</p>
+                </div>
+                <div class="category-item bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow" data-category="dessert">
+                    <div class="w-12 h-12 mx-auto mb-2 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Traditional%20Indian%20sweet%20dessert%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=100&height=100&seq=5&orientation=squarish" alt="Shirinliklar" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-xs text-center text-gray-700 font-medium" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Shirinliklar</p>
+                </div>
+                <div class="category-item bg-white rounded-lg p-4 shadow-sm cursor-pointer hover:shadow-md transition-shadow" data-category="special">
+                    <div class="w-12 h-12 mx-auto mb-2 overflow-hidden rounded-lg">
+                        <img src="https://readdy.ai/api/search-image?query=icon%2C%203D%20cartoon%2C%20Special%20offer%20star%20badge%20with%20sparkles%2C%20the%20icon%20should%20take%20up%2070%25%20of%20the%20frame%2C%20vibrant%20colors%20with%20soft%20gradients%2C%20minimalist%20design%2C%20smooth%20rounded%20shapes%2C%20subtle%20shading%2C%20no%20outlines%2C%20centered%20composition%2C%20isolated%20on%20white%20background%2C%20playful%20and%20friendly%20aesthetic%2C%20isometric%20perspective%2C%20high%20detail%20quality%2C%20clean%20and%20modern%20look%2C%20single%20object%20focus&width=100&height=100&seq=6&orientation=squarish" alt="Maxsus takliflar" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-xs text-center text-gray-700 font-medium" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Maxsus</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-4 mb-6">
+            <div class="bg-gradient-to-r from-primary to-secondary rounded-xl p-6 text-white">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold mb-1">Bugungi maxsus taklif</h3>
+                        <p class="text-sm opacity-90">Biryani + Lassi = 25% chegirma</p>
+                    </div>
+                    <div class="w-12 h-12 flex items-center justify-center">
+                        <i class="ri-fire-fill text-2xl"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-4">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">Mashhur taomlar</h2>
+            <div class="grid grid-cols-2 gap-4">
+                <a href="ovqat.html">
+                <div class="food-item bg-white rounded-lg shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="h-32 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Delicious%20chicken%20biryani%20with%20aromatic%20basmati%20rice%2C%20tender%20chicken%20pieces%2C%20golden%20saffron%20color%2C%20traditional%20Indian%20spices%2C%20garnished%20with%20fried%20onions%20and%20fresh%20herbs%2C%20served%20in%20elegant%20bowl%2C%20professional%20food%20photography%2C%20warm%20lighting%2C%20appetizing%20presentation%2C%20isolated%20on%20clean%20white%20background&width=200&height=150&seq=7&orientation=landscape" alt="Tovuq Biryani" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-3">
+                        <h3 class="font-semibold text-gray-800 text-sm mb-1">Tovuq Biryani</h3>
+                        <p class="text-xs text-gray-600 mb-2">Chicken Biryani</p>
+                        <p class="text-xs text-gray-500 mb-2">Aromatik guruch va yumshoq tovuq</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-bold text-sm">45,000 so'm</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded-button text-xs cursor-pointer !rounded-button">
+                                <i class="ri-add-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </a>
+                <div class="food-item bg-white rounded-lg shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="h-32 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Traditional%20butter%20chicken%20curry%20in%20rich%20creamy%20tomato%20sauce%2C%20tender%20chicken%20pieces%2C%20vibrant%20orange-red%20color%2C%20garnished%20with%20fresh%20cilantro%2C%20served%20in%20authentic%20Indian%20bowl%2C%20professional%20food%20photography%2C%20warm%20lighting%2C%20appetizing%20presentation%2C%20isolated%20on%20clean%20white%20background&width=200&height=150&seq=8&orientation=landscape" alt="Butter Chicken" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-3">
+                        <h3 class="font-semibold text-gray-800 text-sm mb-1">Butter Chicken</h3>
+                        <p class="text-xs text-gray-600 mb-2">Sariyog'li tovuq</p>
+                        <p class="text-xs text-gray-500 mb-2">Kremli pomidor sousida</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-bold text-sm">42,000 so'm</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded-button text-xs cursor-pointer !rounded-button">
+                                <i class="ri-add-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-item bg-white rounded-lg shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="h-32 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Fresh%20naan%20bread%2C%20golden%20brown%20color%2C%20soft%20and%20fluffy%20texture%2C%20traditional%20Indian%20flatbread%2C%20garnished%20with%20butter%20and%20herbs%2C%20served%20on%20wooden%20plate%2C%20professional%20food%20photography%2C%20warm%20lighting%2C%20appetizing%20presentation%2C%20isolated%20on%20clean%20white%20background&width=200&height=150&seq=9&orientation=landscape" alt="Naan Non" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-3">
+                        <h3 class="font-semibold text-gray-800 text-sm mb-1">Naan Non</h3>
+                        <p class="text-xs text-gray-600 mb-2">Fresh Naan Bread</p>
+                        <p class="text-xs text-gray-500 mb-2">Yumshoq an'anaviy non</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-bold text-sm">8,000 so'm</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded-button text-xs cursor-pointer !rounded-button">
+                                <i class="ri-add-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-item bg-white rounded-lg shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="h-32 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Traditional%20mango%20lassi%20in%20tall%20glass%2C%20creamy%20yellow-orange%20color%2C%20thick%20and%20smooth%20texture%2C%20garnished%20with%20mango%20slice%20and%20mint%20leaves%2C%20refreshing%20Indian%20yogurt%20drink%2C%20professional%20food%20photography%2C%20warm%20lighting%2C%20appetizing%20presentation%2C%20isolated%20on%20clean%20white%20background&width=200&height=150&seq=10&orientation=landscape" alt="Mango Lassi" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-3">
+                        <h3 class="font-semibold text-gray-800 text-sm mb-1">Mango Lassi</h3>
+                        <p class="text-xs text-gray-600 mb-2">Mango yogurt drink</p>
+                        <p class="text-xs text-gray-500 mb-2">Shirinli mango ichimlik</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-bold text-sm">15,000 so'm</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded-button text-xs cursor-pointer !rounded-button">
+                                <i class="ri-add-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-item bg-white rounded-lg shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="h-32 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Traditional%20dal%20curry%2C%20yellow%20lentils%20in%20aromatic%20spice%20sauce%2C%20garnished%20with%20fresh%20cilantro%20and%20onions%2C%20served%20in%20authentic%20Indian%20bowl%2C%20professional%20food%20photography%2C%20warm%20lighting%2C%20appetizing%20presentation%2C%20isolated%20on%20clean%20white%20background&width=200&height=150&seq=11&orientation=landscape" alt="Dal Curry" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-3">
+                        <h3 class="font-semibold text-gray-800 text-sm mb-1">Dal Curry</h3>
+                        <p class="text-xs text-gray-600 mb-2">Lentil curry</p>
+                        <p class="text-xs text-gray-500 mb-2">Ziravorli yasmiq sho'rva</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-bold text-sm">28,000 so'm</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded-button text-xs cursor-pointer !rounded-button">
+                                <i class="ri-add-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-item bg-white rounded-lg shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="h-32 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Traditional%20gulab%20jamun%20dessert%2C%20golden%20brown%20sweet%20balls%20in%20sugar%20syrup%2C%20garnished%20with%20pistachios%20and%20rose%20petals%2C%20served%20in%20elegant%20bowl%2C%20professional%20food%20photography%2C%20warm%20lighting%2C%20appetizing%20presentation%2C%20isolated%20on%20clean%20white%20background&width=200&height=150&seq=12&orientation=landscape" alt="Gulab Jamun" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-3">
+                        <h3 class="font-semibold text-gray-800 text-sm mb-1">Gulab Jamun</h3>
+                        <p class="text-xs text-gray-600 mb-2">Sweet dessert</p>
+                        <p class="text-xs text-gray-500 mb-2">Shirinli hind deserti</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary font-bold text-sm">18,000 so'm</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded-button text-xs cursor-pointer !rounded-button">
+                                <i class="ri-add-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-4 mt-8 mb-6">
+            <div class="bg-white rounded-xl p-6 shadow-sm">
+                <h3 class="text-lg font-bold text-gray-800 mb-4">Biz haqimizda</h3>
+                <p class="text-sm text-gray-600 mb-4">Toji Mahal kafesi - bu an'anaviy hind oshxonasining eng yaxshi ta'mlarini taqdim etuvchi joy. Bizning oshpazlarimiz har bir taomni sevgi va g'amxo'rlik bilan tayyorlaydilar.</p>
+                <div class="space-y-3">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-map-pin-line text-primary text-lg"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-gray-800">Manzil</p>
+                            <p class="text-xs text-gray-600">Toshkent sh., Amir Temur ko'chasi 15</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-phone-line text-primary text-lg"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-gray-800">Telefon</p>
+                            <p class="text-xs text-gray-600">+998 90 123 45 67</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-time-line text-primary text-lg"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-gray-800">Ish vaqti</p>
+                            <p class="text-xs text-gray-600">Har kuni 09:00 - 23:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="fixed bottom-0 w-full bg-white border-t border-gray-200 z-50">
+        <div class="grid grid-cols-4 h-16">
+            <button class="flex flex-col items-center justify-center space-y-1 cursor-pointer">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-home-line text-primary text-lg"></i>
+                </div>
+                <span class="text-xs text-primary font-medium">Bosh sahifa</span>
+            </button>
+            <button class="flex flex-col items-center justify-center space-y-1 cursor-pointer">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-search-line text-gray-500 text-lg"></i>
+                </div>
+                <span class="text-xs text-gray-500">Qidiruv</span>
+            </button>
+            <button class="flex flex-col items-center justify-center space-y-1 cursor-pointer">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-heart-line text-gray-500 text-lg"></i>
+                </div>
+                <span class="text-xs text-gray-500">Sevimlilar</span>
+            </button>
+            <button class="flex flex-col items-center justify-center space-y-1 cursor-pointer">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-user-line text-gray-500 text-lg"></i>
+                </div>
+                <a href="profil.html">
+                <span class="text-xs text-gray-500">Profil</span>
+            </a>
+            </button>
+        </div>
+    </nav>
+
+    <div class="fixed bottom-20 right-4 z-40">
+        <button class="w-14 h-14 bg-secondary text-white rounded-full shadow-lg flex items-center justify-center cursor-pointer hover:bg-red-700 transition-colors !rounded-button">
+            <i class="ri-shopping-cart-fill text-xl"></i>
+        </button>
+    </div>
+
+    <script id="category-filter">
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryItems = document.querySelectorAll('.category-item');
+            const foodItems = document.querySelectorAll('.food-item');
+            
+            categoryItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    categoryItems.forEach(cat => cat.classList.remove('ring-2', 'ring-primary'));
+                    this.classList.add('ring-2', 'ring-primary');
+                    
+                    const category = this.dataset.category;
+                    console.log('Selected category:', category);
+                });
+            });
+        });
+    </script>
+
+    <script id="cart-functionality">
+        document.addEventListener('DOMContentLoaded', function() {
+            let cartCount = 3;
+            const cartBadge = document.querySelector('header .ri-shopping-cart-line').nextElementSibling;
+            const addButtons = document.querySelectorAll('.food-item button');
+            
+            addButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    cartCount++;
+                    cartBadge.textContent = cartCount;
+                    
+                    this.innerHTML = '<i class="ri-check-line"></i>';
+                    this.classList.add('bg-green-500');
+                    this.classList.remove('bg-primary');
+                    
+                    setTimeout(() => {
+                        this.innerHTML = '<i class="ri-add-line"></i>';
+                        this.classList.remove('bg-green-500');
+                        this.classList.add('bg-primary');
+                    }, 1000);
+                });
+            });
+        });
+    </script>
+
+    <script id="navigation-tabs">
+        document.addEventListener('DOMContentLoaded', function() {
+            const navButtons = document.querySelectorAll('nav button');
+            
+            navButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    navButtons.forEach(btn => {
+                        const icon = btn.querySelector('i');
+                        const text = btn.querySelector('span');
+                        icon.classList.remove('text-primary');
+                        icon.classList.add('text-gray-500');
+                        text.classList.remove('text-primary', 'font-medium');
+                        text.classList.add('text-gray-500');
+                    });
+                    
+                    const icon = this.querySelector('i');
+                    const text = this.querySelector('span');
+                    icon.classList.remove('text-gray-500');
+                    icon.classList.add('text-primary');
+                    text.classList.remove('text-gray-500');
+                    text.classList.add('text-primary', 'font-medium');
+                });
+            });
+        });
+    </script>
+
+</html>
